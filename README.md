@@ -7,7 +7,7 @@ A full-stack warehouse management application built with **React + TypeScript (V
 ## 📑 Core Documentation Links
 - **[System Architecture & Design (DESIGN.md)](./DESIGN.md)**: Details domain models, RBAC rules, failure handling, and historical chart definitions.
 - **[AI Usage Declaration (AI_USAGE.md)](./AI_USAGE.md)**: AI tools used, verification workflows, and technical ownership.
-- **[Backend Setup & Runtime Guide (backend/README.md)](./backend/README.md)**: Python version, migrations, database options, and environment variables.
+- **[Backend Setup & Runtime Guide (API Repository)](https://github.com/Nareshkumawat-star/wms-api#readme)**: Python version, migrations, database options, and environment variables.
 
 ---
 
